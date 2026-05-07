@@ -1,0 +1,6 @@
+ functions-framework==3.*
+google-cloud-documentai>=2.20.0
+google-cloud-storage>=2.10.0
+google-cloud-aiplatform>=1.38.0
+vertexai>=1.38.0
+qdrant-client>=1.7.0

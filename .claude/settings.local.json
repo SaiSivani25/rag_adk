@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Projects\\\\rag_agent_adk\" -Recurse -Exclude venv | Where-Object { $_.FullName -notmatch 'venv' } | Select-Object FullName | ConvertTo-Csv -NoTypeInformation)"
+    ]
+  }
+}
